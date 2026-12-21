@@ -1,0 +1,11 @@
+langchain
+python-dotenv
+pymupdf
+langchain-google-genai
+langchain-community
+langchain-postgres
+asyncpg
+langchain_core
+langsmith
+langchain-openai
+langchain-groq
