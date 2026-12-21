@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "question": "According to the lab report comment, what does a Mentzer Index value greater than 13 indicate?",
+    "expected_answer": "A Mentzer Index value greater than 13 indicates a probability of Iron Deficiency Anaemia (whereas a value below 13 indicates likelihood of Beta-Thalassemia trait, for which Hb HPLC is advised).",
+    "expected_sources": [{ "document": "478066657_SL_2025-05-08T145400_report.pdf", "page": 1 }]
+  },
+  {
+    "id": 2,
+    "question": "In multimodal emotion recognition, what is the difference between early fusion and late fusion?",
+    "expected_answer": "In early fusion, features from different sources are combined before classification; in late fusion, separate models analyse each source and their predictions are combined.",
+    "expected_sources": [{ "document": "AI_Emotion_Recognition.docx.pdf", "page": 4 }]
+  },
+  {
+    "id": 3,
+    "question": "How many total nodes are explored by standard backtracking in the 8-Queens problem according to Assignment II?",
+    "expected_answer": "2,057 nodes (1 + 8 + 42 + 140 + 344 + 568 + 550 + 312 + 92), yielding 92 valid solutions when rotations and reflections are counted separately.",
+    "expected_sources": [{ "document": "Assignment II - AI and CI.pdf", "page": 4 }]
+  },
+  {
+    "id": 4,
+    "question": "What process allows dental implants to integrate with the jawbone for stability and durability?",
+    "expected_answer": "Osseointegration.",
+    "expected_sources": [{ "document": "Basic question.pdf", "page": 3 }]
+  },
+  {
+    "id": 5,
+    "question": "In Project 3 (Self-Healing LLM Gateway), what are the three circuit breaker states and which one enables self-healing?",
+    "expected_answer": "The three states are closed, open, and half-open. Half-open probes make the gateway self-healing by sending a small percentage of traffic back to a recovering provider, closing the breaker on success or reopening it immediately on failure.",
+    "expected_sources": [{ "document": "BASWE_Build_These_Six_Projects.pdf", "page": 9 }]
+  },
+  {
+    "id": 6,
+    "question": "What project is listed on Aditya Pathak's resume?",
+    "expected_answer": "A Slack clone.",
+    "expected_sources": [{ "document": "Copy of Resume Aditya Pathak.pdf", "page": 0 }]
+  },
+  {
+    "id": 7,
+    "question": "Which three platforms does Section 1 of the SEO Questionnaire ask the client to share access to?",
+    "expected_answer": "Google Analytics, Google Search Console, and Google Ads.",
+    "expected_sources": [{ "document": "Copy of Template by Ahrefs.pdf", "page": 0 }]
+  },
+  {
+    "id": 8,
+    "question": "What is another name for heart bypass surgery, and how long does recovery typically take?",
+    "expected_answer": "Coronary artery bypass graft (CABG). Recovery typically takes a few weeks, with most patients returning to normal activities within 6–8 weeks.",
+    "expected_sources": [{ "document": "GMB Anesh Jain.pdf", "page": 5 }]
+  },
+  {
+    "id": 9,
+    "question": "Who wrote the Frontend Developer Recommendation Letter for Aditya and what is their role?",
+    "expected_answer": "Utkrisht Singh, Co-founder of Edutribe.",
+    "expected_sources": [{ "document": "Letter of recommendation.pdf", "page": 0 }]
+  },
+  {
+    "id": 10,
+    "question": "What is the value equation presented in the LinkedIn Optimization Toolkit?",
+    "expected_answer": "Value = (Dream Outcome × Perceived Likelihood) ÷ (Time Delay × Effort & Sacrifice).",
+    "expected_sources": [{ "document": "LinkedIn Optimization Toolkit.pdf", "page": 1 }]
+  },
+  {
+    "id": 11,
+    "question": "What three parameters should an Express middleware function accept, and what is the purpose of the third parameter?",
+    "expected_answer": "It accepts req, res, and next. Calling next signals to Express that the middleware function is done.",
+    "expected_sources": [{ "document": "nodejs.pdf", "page": 83 }]
+  },
+  {
+    "id": 12,
+    "question": "According to Homework 2 (Q8), why can't an existing tuple element be reassigned in Python?",
+    "expected_answer": "Tuples are immutable, so attempting to reassign an element raises a TypeError.",
+    "expected_sources": [{ "document": "Programming Assignment_Aditya Pathak.docx.pdf", "page": 5 }]
+  },
+  {
+    "id": 13,
+    "question": "According to the Instagram hacks section, which engagement metric does the algorithm prioritize most?",
+    "expected_answer": "Share.",
+    "expected_sources": [{ "document": "Reel Script.pdf", "page": 1 }]
+  }
+]
